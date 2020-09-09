@@ -7,5 +7,5 @@
 ## download a rpm and specify a destination dir:
 `yumdownloader --downloadonly --destdir=<dir> <package name>`
 
-## download a rpm, specify a destination dir and include dependency packages:
+## download a rpm including dependency packages:
 `yumdownloader --downloadonly --destdir=<dir> --resolve <package name>`
