@@ -2,5 +2,8 @@
  * [Linux](https://github.com/maureliosilverio/knowledgebase/wiki/Linux)
    * [Apt](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-apt)
    * [Find](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-find)
+   * [Firewalld](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-firewalld)
+   * [Ip](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-ip)
+   * [Route](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-route)
    * [Yum](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-yum)
    * [Yumdownloader](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-yumdownloader)
