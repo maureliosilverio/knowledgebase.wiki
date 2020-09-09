@@ -15,6 +15,7 @@
 
 ## find and run a command:
 `find <dir> -type f -exec <command> {} \;`
+
 `find <dir> -type d -exec <command> {} \;`
 
 ## find files older than x time:
