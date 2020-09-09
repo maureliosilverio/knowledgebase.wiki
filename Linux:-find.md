@@ -1,7 +1,7 @@
-# find files
+## find files
 `find <dir> -type f`
 
-# find directories
+## find directories
 `find <dir> -type d`
 
 ## find files by name
