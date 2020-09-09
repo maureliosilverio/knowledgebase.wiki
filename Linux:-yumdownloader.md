@@ -1,11 +1,11 @@
-## instalation:
+## Instalation:
 `yum install -y yum-utils`
 
-## download a rpm package:
+## Download a rpm package:
 `yumdownloader --downloadonly <package name>`
 
-## download a rpm and specify a destination dir:
+## Download a rpm and specify a destination dir:
 `yumdownloader --downloadonly --destdir=<dir> <package name>`
 
-## download a rpm including dependency packages:
+## Download a rpm including dependency packages:
 `yumdownloader --downloadonly --destdir=<dir> --resolve <package name>`
