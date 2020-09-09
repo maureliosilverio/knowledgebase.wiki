@@ -1,3 +1,6 @@
  * [Home](https://github.com/maureliosilverio/knowledgebase/wiki/Home)
  * [Linux](https://github.com/maureliosilverio/knowledgebase/wiki/Linux)
    * [Apt](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-apt)
+   * [Find](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-find)
+   * [Yum](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-yum)
+   * [Yumdownloader](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-yumdownloader)
