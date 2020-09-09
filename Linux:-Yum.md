@@ -7,6 +7,6 @@
 ## List available packages
 `yum list all`
 
-# List all version of a package
+## List all version of a package
 `yum --showduplicates list <package name>`
 
