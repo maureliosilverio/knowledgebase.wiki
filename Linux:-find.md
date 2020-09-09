@@ -1,25 +1,25 @@
-## find files
+## Find files
 `find <dir> -type f`
 
-## find directories
+## Find directories
 `find <dir> -type d`
 
-## find files by name
+## Find files by name
 `find . -name '<filename>'`
 
-## find a file without a specific word
+## Find a file without a specific word
 `find . ! -name '*<word>*'`
 
-## find files by extension:`
+## Find files by extension:`
 `find . -name '*.<extension>'`
 
-## find and run a command:
+## Find and run a command:
 `find <dir> -type f -exec <command> {} \;`
 
 `find <dir> -type d -exec <command> {} \;`
 
-## find files older than x time:
+## Find files older than x time:
 `find <dir> -mtime <x>`
 
-## find file newer than x time:
+## Find file newer than x time:
 `find <dir> -mtime +<x>`
