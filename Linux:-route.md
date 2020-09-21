@@ -1,7 +1,7 @@
 ## List routes
 `route -n`
 
-## Add static route
+## Add static route:
 `route add  <ip address>/<mask> gw <gateway ip> dev <device>`
 
 ## Remove a route
@@ -10,6 +10,9 @@
 `route del -net <netaddress/mask> # < delete a network route`
 
 `route del default gw 0.0.0.0 dev <device> # < delete a default gateway`
+
+## Add a default gateway:
+`route add default gw <ip address>`
 
 ## Permanent static routes
 Create or edit `/etc/sysconfig/network-scripts/route-<interface-name>`
