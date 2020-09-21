@@ -4,7 +4,7 @@
 ## show only ip version 4:
 `ip -4 addr`
 
-## show coloful output:
+## show colorful output:
 `ip -c -4 addr`
 
 ## show link information
