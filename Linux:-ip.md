@@ -4,6 +4,9 @@
 ## show only ip version 4:
 `ip -4 addr`
 
+## show coloful output:
+`ip -c -4 addr`
+
 ## show link information
 `ip link show dev <device>`
 
