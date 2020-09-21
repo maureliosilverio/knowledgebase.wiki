@@ -1,6 +1,9 @@
 ## show ip list
 `ip addr`
 
+## show only ip version 4:
+`ip -4 addr`
+
 ## show link information
 `ip link show dev <device>`
 
@@ -11,7 +14,7 @@
 `ip addr add <ip address>/<mask> dev <device>`
 
 ## remove ip from interface
-`ip addr del <ip address>/<mask> dev <device>
+`ip addr del <ip address>/<mask> dev <device>`
 
 ## show neighbours (similar to arp)
 `ip neigh`
