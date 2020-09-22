@@ -1,5 +1,5 @@
 ## Add user:
-`user add -m -d <home path> -g <group> -p <password> -s <shell> <username>`
+`useradd -m -d <home path> -g <group> -p <password> -s <shell> <username>`
 
 ## Check user information:
 `getent passwd <username>`
