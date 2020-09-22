@@ -10,3 +10,6 @@
 ## List all version of a package
 `yum --showduplicates list <package name>`
 
+## Install a specific version of a package:
+`yum install <package_name>-<version_info>`
+
