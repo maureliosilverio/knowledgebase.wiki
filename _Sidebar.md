@@ -12,3 +12,4 @@
    * [User mgmt](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-user-mgmt)
    * [Yum](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-yum)
    * [Yumdownloader](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-yumdownloader)
+ * [Kafka](https://github.com/maureliosilverio/knowledgebase/wiki/Kafka)
