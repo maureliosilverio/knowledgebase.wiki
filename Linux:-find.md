@@ -24,8 +24,5 @@ find <path> <options>
 
 `find <dir> -type d -exec <command> {} \;`
 
-## Find files older than x time:
-`find <dir> -mtime <x>`
-
-## Find file newer than x time:
-`find <dir> -mtime +<x>`
+## Find files changed in the last n*24 hours:
+`find <dir> -ctime <n>`
