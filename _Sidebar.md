@@ -10,6 +10,6 @@
    * [Swap](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-swap)
    * [Timedatectl](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-timedatectl)
    * [User mgmt](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-user-mgmt)
-   * [Yum | rpm](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-yum)
+   * [Yum | rpm](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-Yum-%7C-rpm)
    * [Yumdownloader](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-yumdownloader)
  * [Kafka](https://github.com/maureliosilverio/knowledgebase/wiki/Kafka)
