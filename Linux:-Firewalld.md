@@ -11,7 +11,7 @@
 `firewall-cmd --add-port=<port>/<protocol>`
 
 ## allow traffic to a service:
-´firewall-cmd --zone=public --add-service=<service_name>`
+`firewall-cmd --zone=public --add-service=<service_name>`
 
 ## Reload the configuration:
 `firewall-cmd –reload`
