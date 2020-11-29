@@ -13,3 +13,5 @@
 ## Install a specific version of a package:
 `yum install <package_name>-<version_info>`
 
+## search for packages
+`rpm -qa <package_name>`
