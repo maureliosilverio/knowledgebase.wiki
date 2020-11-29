@@ -4,6 +4,9 @@
 ## Add static route:
 `route add  <ip address>/<mask> gw <gateway ip> dev <device>`
 
+## Add static route with merics:
+`route add  <ip address>/<mask> gw <gateway ip> dev <device> metric <metric_number>` 
+
 ## Remove a route
 `route del <ipaddress> # < delete a single ip route`
 
