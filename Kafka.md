@@ -23,7 +23,7 @@
 `<kafka_dir>/bin/kafka-topics.sh --zookeeper localhost:2181 --describe --topics-with-overrides`
 
 ### Set retention:
-`<kafka_dir>/bin/kafka-topics.sh --zookeeper 127.0.0.1:2181 --alter --config retention.ms=43200000 --topic <topic name> --command-config /opt/kafka/config/client-ssl.properties
+`<kafka_dir>/bin/kafka-topics.sh --zookeeper 127.0.0.1:2181 --alter --config retention.ms=43200000 --topic <topic name> --command-config /opt/kafka/config/client-ssl.properties`
 
 
 > #### When One-way SSL is enable: 
