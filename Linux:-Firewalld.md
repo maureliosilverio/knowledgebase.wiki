@@ -19,12 +19,14 @@
 ## Allow traffic to a specific IP address (or network)
 
 ### Create a zone:
-firewall-cmd --new-zone=http_access --permanent
-firewall-cmd --reload
+`firewall-cmd --new-zone=http_access --permanent`
+
+`firewall-cmd --reload`
 
 ### Add a source to the zone:
-firewall-cmd --zone=http_access --add-source=192.168.3.1/32 --permanent
+`firewall-cmd --zone=http_access --add-source=192.168.3.1/32 --permanent`
 
 ### Allow a port/protocol to a zone:
-firewall-cmd --zone=http_access --add-port=443/tcp --permanent
-firewall-cmd --reload
+`firewall-cmd --zone=http_access --add-port=443/tcp --permanent`
+
+`firewall-cmd --reload`
