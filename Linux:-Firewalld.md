@@ -14,7 +14,7 @@
 `firewall-cmd --zone=public --add-service=<service_name>`
 
 ## Reload the configuration:
-`firewall-cmd –reload`
+`firewall-cmd –-reload`
 
 ## Allow traffic to a specific IP address (or network)
 
