@@ -1,6 +1,7 @@
  * [Home](https://github.com/maureliosilverio/knowledgebase/wiki/Home)
  * [Linux](https://github.com/maureliosilverio/knowledgebase/wiki/Linux)
    * [Apt](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-apt)
+   * [date](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-date)
    * [Find](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-find)
    * [Firewalld](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-firewalld)
    * [Ip](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-ip)
