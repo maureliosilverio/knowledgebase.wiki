@@ -5,6 +5,7 @@
    * [Firewalld](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-firewalld)
    * [Ip](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-ip)
    * [Ipv4 forwarding](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-ipv4-forwarding)
+   * [Ipv6 Disabling](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-IPv6-Disabling)
    * [Route](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-route)
    * [Swaks](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-swaks)
    * [Swap](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-swap)
