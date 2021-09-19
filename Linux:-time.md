@@ -5,6 +5,7 @@
 `date "+%b %d %T"`
 
 Command output:
+
 `Sep 19 15:13:01`
 
 ## Set time
