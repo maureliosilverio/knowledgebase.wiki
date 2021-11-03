@@ -8,7 +8,10 @@
 `ip -c -4 addr`
 
 ## show link information
-`ip link show dev <device>`
+`ip link show dev <interface>`
+
+## Bring up an interface
+`ip link set dev <interface> up`
 
 ## show route table
 `ip route`
