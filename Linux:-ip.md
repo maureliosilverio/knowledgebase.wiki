@@ -1,11 +1,5 @@
 ## show ip list
-`ip addr`
-
-## show only ip version 4:
-`ip -4 addr`
-
-## show colorful output:
-`ip -c -4 addr`
+`ip a`
 
 ## show link information
 `ip link show dev <interface>`
@@ -14,7 +8,7 @@
 `ip link set dev <interface> up`
 
 ## show route table
-`ip route`
+`ip r`
 
 ## add new ip on interface
 `ip addr add <ip address>/<mask> dev <device>`
@@ -24,3 +18,6 @@
 
 ## show neighbours (similar to arp)
 `ip neigh`
+
+## Set MTU for an interface
+`ip link set <interface_name> mtu 9000`
