@@ -15,3 +15,18 @@
 ## Turn off automatic clock sync:
 `timedatectl set-ntp 0`
 
+## Enable NTP server
+`timedatectl set-ntp true`
+
+## List enabled NTP servers:
+`timedatectl show-timesync –all`
+
+## Add NTP server address:
+Edit the line below in /etc/systemd/timesyncd.conf:
+
+`NTP=pool.ntp.org 0.south-america.pool.ntp.org`
+
+Restart timesyncd:
+
+`systemctl restart systemd-timesyncd`
+
