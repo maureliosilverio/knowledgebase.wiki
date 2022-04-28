@@ -1,5 +1,5 @@
 ## Check TCP port:
-`netcat host port`
+`netcat -v host port`
 
 ## Check UDP port:
-`netcat -u host port`
+`netcat -v -u host port`
