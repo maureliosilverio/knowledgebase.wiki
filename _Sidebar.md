@@ -7,6 +7,7 @@
    * [ip](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-ip)
    * [Ipv4 forwarding](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-ipv4-forwarding)
    * [Ipv6 Disabling](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-IPv6-Disabling)
+   * [netcat](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-netcat)
    * [route](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-route)
    * [ssh-keygen](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-ssh-keygen)
    * [swaks](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-swaks)
