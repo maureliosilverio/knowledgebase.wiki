@@ -8,10 +8,10 @@
 `firewall-cmd --list-ports`
 
 ## Allow traffic to a port/protocol:
-`firewall-cmd --add-port=<port>/<protocol>`
+`firewall-cmd --add-port=<port>/<protocol> --permanent`
 
 ## allow traffic to a service:
-`firewall-cmd --zone=public --add-service=<service_name>`
+`firewall-cmd --zone=public --add-service=<service_name> --permanent`
 
 ## Reload the configuration:
 `firewall-cmd –-reload`
