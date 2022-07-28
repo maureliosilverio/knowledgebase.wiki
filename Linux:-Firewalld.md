@@ -10,6 +10,9 @@
 ## Allow traffic to a port/protocol:
 `firewall-cmd --add-port=<port>/<protocol> --permanent`
 
+## Remove a rule:
+`firewall-cmd --remove-port=<port>/<protocol> --permanent`
+
 ## allow traffic to a service:
 `firewall-cmd --zone=public --add-service=<service_name> --permanent`
 
