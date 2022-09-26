@@ -14,6 +14,7 @@
    * [Swap](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-swap)
    * [tcpdump](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-tcpdump)
    * [timedatectl](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-timedatectl)
+   * [ufw](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-ufw)
    * [User mgmt](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-user-mgmt)
    * [yum | rpm](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-Yum-%7C-rpm)
    * [yumdownloader](https://github.com/maureliosilverio/knowledgebase/wiki/Linux:-yumdownloader)
